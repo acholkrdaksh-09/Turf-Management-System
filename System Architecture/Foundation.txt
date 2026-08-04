@@ -1,0 +1,68 @@
+Milestone 2 — Foundation
+│
+├── Backend
+│   ├── FastAPI application boots
+│   ├── Environment configuration
+│   ├── PostgreSQL connection
+│   ├── SQLAlchemy configured
+│   ├── Alembic configured
+│   └── Health endpoint
+│
+├── Frontend
+│   ├── React/Vite boots
+│   ├── Routing foundation
+│   ├── API client
+│   └── Environment configuration
+│
+├── Integration
+│   ├── Frontend → Backend
+│   ├── Backend → Database
+│   └── Environment separation
+│
+└── Engineering
+    ├── Error handling foundation
+    ├── Git conventions
+    └── Development README
+
+#BUILD ORDER#
+1. Backend boots
+    ↓
+2. Database connection
+    ↓
+3. Migration system
+    ↓
+4. Health endpoint
+    ↓
+5. Frontend boots
+    ↓
+6. Frontend API client
+    ↓
+7. Frontend → Backend
+    ↓
+8. Backend → Database
+    ↓
+9. Verify entire stack
+    ↓
+10. Commit
+
+Browser
+   │
+   │ HTTP
+   ▼
+React
+   │
+   │ API request
+   ▼
+FastAPI
+   │
+   │ SQLAlchemy
+   ▼
+PostgreSQL
+
+For the backend, I'd use:
+
+Python + FastAPI + SQLAlchemy 2.x + Pydantic + Alembic + PostgreSQL
+
+For the frontend:
+
+React + Vite + TypeScript

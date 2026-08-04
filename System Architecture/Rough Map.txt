@@ -1,0 +1,141 @@
+System Architecture
+│
+├── Frontend
+│   ├── Definition
+│   ├── Purpose
+│   ├── Technology Stack
+│   ├── Folder Structure
+│   ├── Application Structure
+│   ├── Routing
+│   ├── Layout System
+│   ├── Components
+│   ├── State Management
+│   ├── Forms & Validation
+│   ├── API Communication
+│   ├── Authentication Handling
+│   ├── Error Handling
+│   ├── Performance
+│   ├── Security
+│   ├── Build Process
+│   ├── Deployment
+│   └── Future Improvements
+│
+├── Backend
+│   ├── Definition
+│   ├── Purpose
+│   ├── Technology Stack
+│   ├── Project Structure
+│   ├── Architecture Pattern
+│   ├── API Layer
+│   ├── Service Layer
+│   ├── Repository Layer
+│   ├── Database Layer
+│   ├── Authentication
+│   ├── Authorization
+│   ├── Validation
+│   ├── Middleware
+│   ├── Configuration
+│   ├── Logging
+│   ├── Exception Handling
+│   ├── Background Tasks
+│   ├── Performance
+│   ├── Security
+│   ├── Testing
+│   ├── Deployment
+│   └── Future Improvements
+│
+├── Database
+│   ├── Definition
+│   ├── Purpose
+│   ├── DBMS
+│   ├── Database Design
+│   ├── ER Diagram
+│   ├── Tables
+│   ├── Relationships
+│   ├── Constraints
+│   ├── Indexes
+│   ├── Views
+│   ├── Transactions
+│   ├── Backup Strategy
+│   ├── Recovery
+│   ├── Optimization
+│   ├── Security
+│   ├── Migration Strategy
+│   └── Future Improvements
+│
+├── API
+│   ├── Definition
+│   ├── Purpose
+│   ├── API Style
+│   ├── Resource Structure
+│   ├── Endpoint Standards
+│   ├── Request Models
+│   ├── Response Models
+│   ├── Authentication
+│   ├── Authorization
+│   ├── Validation
+│   ├── Error Responses
+│   ├── Versioning
+│   ├── Rate Limiting
+│   ├── Documentation
+│   ├── Testing
+│   └── Future Improvements
+│
+├── External Services
+│   ├── Razorpay
+│   ├── Email
+│   ├── SMS
+│   ├── Maps
+│   ├── Cloud Storage
+│   └── Future Integrations
+│
+├── Security
+│   ├── Authentication
+│   ├── Authorization
+│   ├── Password Security
+│   ├── JWT
+│   ├── API Security
+│   ├── Input Validation
+│   ├── SQL Injection Protection
+│   ├── XSS Protection
+│   ├── CSRF Strategy
+│   ├── Secrets Management
+│   ├── HTTPS
+│   ├── Audit Logs
+│   └── Future Security
+│
+├── Infrastructure
+│   ├── Development Environment
+│   ├── Environment Variables
+│   ├── Docker
+│   ├── Web Server
+│   ├── Reverse Proxy
+│   ├── Logging
+│   ├── Monitoring
+│   ├── Backup
+│   ├── Deployment Pipeline
+│   ├── Scaling Strategy
+│   └── Disaster Recovery
+│
+├── Testing
+│   ├── Testing Strategy
+│   ├── Unit Tests
+│   ├── Integration Tests
+│   ├── API Tests
+│   ├── Frontend Tests
+│   ├── Manual Testing
+│   ├── Regression Testing
+│   ├── Performance Testing
+│   ├── Security Testing
+│   └── Acceptance Testing
+│
+└── Documentation
+    ├── System Documentation
+    ├── API Documentation
+    ├── Database Documentation
+    ├── Deployment Guide
+    ├── User Guide
+    ├── Developer Guide
+    ├── Coding Standards
+    ├── Changelog
+    └── Architecture Decisions
